@@ -26,11 +26,11 @@
 2. `index.html` 为项目入口文件
 3. `assets` 为项目打包好的静态资源目录
 4. **`config` 为项目自定义配置目录**
-   - [`banner.js`](./banner.js.md) 为横幅配置文件
-   - [`command.js`](./command.js.md) 为指令配置文件
-   - [`mappool.js`](./mappool.js.md) 为图池配置文件
-   - [`tournamant.js`](./tournament.js.md) 为比赛配置文件
-   - [`user.js`](./user.js.md) 为用户配置文件
+   - [`banner.js`](https://github.com/SIyuyuko/osu-tourney-web/wiki/banner.js) 为横幅配置文件
+   - [`command.js`](https://github.com/SIyuyuko/osu-tourney-web/wiki/command.js) 为指令配置文件
+   - [`mappool.js`](https://github.com/SIyuyuko/osu-tourney-web/wiki/mappool.js) 为图池配置文件
+   - [`tournamant.js`](https://github.com/SIyuyuko/osu-tourney-web/wiki/tournament.js) 为比赛配置文件
+   - [`user.js`](https://github.com/SIyuyuko/osu-tourney-web/wiki/user.js) 为用户配置文件
    - `image` 为自定义图片配置目录
      - `tournament` 存放比赛图片
 	 - `user` 存放用户图片
