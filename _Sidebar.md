@@ -1,13 +1,29 @@
 # 目录 Menu of Wiki
 
-## _Keep in mind that this wiki is not yet finished._
+_Keep in mind that this wiki is not yet finished._
 
-## 介绍 Intro
+## 中文
 
-## 配置 config
- * [用户 user]
- * [横幅 banner]
- * [比赛 tournament]
- * [图池 mappool]
- * [指令 command]
- * [图片 image]
+### [介绍](./Intro.md)
+
+### 配置
+
+* [user.js](./user.js.md)
+* [banner](./banner.js.md)
+* [tournament](./tournament.js.md)
+* [mappool](./mappool.js.md)
+* [command](./command.js.md)
+* [image]
+
+## English
+
+### Intro
+
+### Config
+
+* [user]
+* [banner]
+* [tournament]
+* [mappool]
+* [command]
+* [image]
