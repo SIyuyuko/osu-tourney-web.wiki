@@ -4,15 +4,15 @@ _Keep in mind that this wiki is not yet finished._
 
 ## 中文
 
-### [介绍](./Intro.md)
+### [介绍](https://github.com/SIyuyuko/osu-tourney-web/wiki/Intro)
 
 ### 配置
 
-* [user.js](./user.js.md)
-* [banner](./banner.js.md)
-* [tournament](./tournament.js.md)
-* [mappool](./mappool.js.md)
-* [command](./command.js.md)
+* [user.js](https://github.com/SIyuyuko/osu-tourney-web/wiki/user.js)
+* [banner](https://github.com/SIyuyuko/osu-tourney-web/wiki/banner.js)
+* [tournament](https://github.com/SIyuyuko/osu-tourney-web/wiki/tournament.js)
+* [mappool](https://github.com/SIyuyuko/osu-tourney-web/wiki/mappool.js)
+* [command](https://github.com/SIyuyuko/osu-tourney-web/wiki/command.js)
 * [image]
 
 ## English
