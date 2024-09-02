@@ -9,11 +9,11 @@ _Keep in mind that this wiki is not yet finished._
 ### 配置
 
 * [user.js](https://github.com/SIyuyuko/osu-tourney-web/wiki/user.js)
-* [banner](https://github.com/SIyuyuko/osu-tourney-web/wiki/banner.js)
-* [tournament](https://github.com/SIyuyuko/osu-tourney-web/wiki/tournament.js)
-* [mappool](https://github.com/SIyuyuko/osu-tourney-web/wiki/mappool.js)
-* [command](https://github.com/SIyuyuko/osu-tourney-web/wiki/command.js)
-* [image]
+* [banner.js](https://github.com/SIyuyuko/osu-tourney-web/wiki/banner.js)
+* [tournament.js](https://github.com/SIyuyuko/osu-tourney-web/wiki/tournament.js)
+* [mappool.js](https://github.com/SIyuyuko/osu-tourney-web/wiki/mappool.js)
+* [command.js](https://github.com/SIyuyuko/osu-tourney-web/wiki/command.js)
+* image
 
 ## English
 
@@ -21,9 +21,9 @@ _Keep in mind that this wiki is not yet finished._
 
 ### Config
 
-* [user]
-* [banner]
-* [tournament]
-* [mappool]
-* [command]
-* [image]
+* user.js
+* banner.js
+* tournament.js
+* mappool.js
+* command.js
+* image
