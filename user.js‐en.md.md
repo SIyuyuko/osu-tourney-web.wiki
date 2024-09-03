@@ -2,7 +2,7 @@
 
 `user.js`saves the personal information and custom texts of the user, which will be displayed on the homepage.
 
-## Optional Parameters
+## Options
 
 ### name
 
