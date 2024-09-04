@@ -47,6 +47,7 @@ Customize the start date of a certain event (date formatted as `YYYY-MM-DD`).Thi
 Need `character` to be not null. If `character` is null, both parameters will be using their default values.
 
 > Example: parameters set as follows: `activeDate: 2022-06-21'` , `character: 'Staff'`, the homepage will display the following text:
+>
 > *You have been Staff for 786 days ✨*
 
 ### character
@@ -104,7 +105,7 @@ The project display language supports Simplified Chinese and English, and the de
 ### theme
 
 - Type: 'light' |'dark '`
-- Default: 'light'`
+- Default: `'light'`
 
 The project theme supports both daytime and nighttime modes, and the default theme is daytime mode.
 
