@@ -94,9 +94,24 @@ Daily words that are showing at nighttime. (7:00 PM to 12:00 PM)
 
 Daily words that are showing before dawn. (1:00 AM to 5:00 AM)
 
+### language
+
+- Type: 'zh' | 'en'`
+- Default: `'zh'`
+
+The project display language supports Simplified Chinese and English, and the default display language is Simplified Chinese.
+
+### theme
+
+- Type: 'light' |'dark '`
+- Default: 'light'`
+
+The project theme supports both daytime and nighttime modes, and the default theme is daytime mode.
+
 ## Default Configurations
 
 ```js
+// config template see here: https://github.com/SIyuyuko/osu-tourney-web/wiki/user.js-en#default-configurations
 window.user = {
   // username
   name: 'Guest',
@@ -115,5 +130,9 @@ window.user = {
     evening: 'Good evening 🌛',
     night: 'Sweet dreams to good night 😴',
   },
+  // display language
+  language: 'zh',
+  // project theme
+  theme: 'light',
 };
 ```

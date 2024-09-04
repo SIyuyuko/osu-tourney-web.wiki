@@ -71,21 +71,21 @@
 #### dailyWords.morning
 
 - 类型： `string`
-- 默认值：`'一日之计在于晨'`
+- 默认值：`'一日之计在于晨 🌅'`
 
 上午的每日一句，出现时段为上午 6 点至中午 12 点。
 
 #### dailyWords.afternoon
 
 - 类型： `String`
-- 默认值：`'蝉在叫，Staff坏掉'`
+- 默认值：`'蝉在叫，Staff坏掉 🍃'`
 
 下午的每日一句，出现时段为下午 1 点至下午 6 点。
 
 #### dailyWords.evening
 
 - 类型： `string`
-- 默认值：`'夜深了，还在努力肝主表格吗'`
+- 默认值：`'夜深了，还在努力肝主表格吗 🌙'`
 
 晚上的每日一句，出现时段为晚上 7 点至晚上 12 点。
 
@@ -113,6 +113,7 @@
 ## 默认配置
 
 ```js
+// 配置模版：https://github.com/SIyuyuko/osu-tourney-web/wiki/user.js#默认配置
 window.user = {
   // 用户名
   name: 'Guest',
@@ -126,9 +127,9 @@ window.user = {
   character: '',
   // 每日一句
   dailyWords: {
-    morning: '一日之计在于晨',
-    afternoon: '蝉在叫，Staff坏掉',
-    evening: '夜深了，还在努力肝主表格吗',
+    morning: '一日之计在于晨 🌅',
+    afternoon: '蝉在叫，Staff坏掉 🍃',
+    evening: '夜深了，还在努力肝主表格吗 🌙',
     night: 'Good night 😴',
   },
   // 项目语言

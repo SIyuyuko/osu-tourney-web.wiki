@@ -110,6 +110,7 @@
 ## 默认配置
 
 ```js
+// 配置模版：https://github.com/SIyuyuko/osu-tourney-web/wiki/mappool.js#默认配置
 window.mappool = {
   // 图池列表
   list: [

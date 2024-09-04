@@ -110,6 +110,7 @@ Please ensure its value in line with the name of existing tournaments. If there'
 ## Default Configurations
 
 ```js
+// config template see here: https://github.com/SIyuyuko/osu-tourney-web/wiki/mappool.js-en#default-configurations
 window.mappool = {
   // Tournament list
   list: [

@@ -21,9 +21,9 @@ _Keep in mind that this wiki is not yet finished._
 
 ### Config
 
-* user.js
+* [user.js](https://github.com/SIyuyuko/osu-tourney-web/wiki/user.js-en)
 * banner.js
 * tournament.js
-* mappool.js
+* [mappool.js](https://github.com/SIyuyuko/osu-tourney-web/wiki/mappool.js-en)
 * command.js
 * image
