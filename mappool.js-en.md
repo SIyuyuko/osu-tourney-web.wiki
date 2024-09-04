@@ -1,6 +1,6 @@
 ## Introduction
 
-`mappool.js` contains mappool configuration and is used to manage rounds of mappools for different tourneys.
+`mappool.js` saves mappool configurations and is used to manage rounds of mappools for different tournaments.
 
 ## Options
 
@@ -9,7 +9,7 @@
 - Type: `array`
 - Default: `[]`
 
-Tournament list, an array of objects. Each object in array stands for one tourney and each tourney object is wrapped by `{}`. A typical structure of tourney object is as follows:
+Tournament list, an array of objects. Each object in array stands for one tournament and is wrapped by `{}`. A typical structure of the object is as follows:
 
 ```js
 {
@@ -23,14 +23,14 @@ Tournament list, an array of objects. Each object in array stands for one tourne
 - Type: `string`
 - Default: `''`
 
-Name of your tournament. Appears within mappool list as cards.
+Name of the tournament that appears within mappool list as a card.
 
 #### children
 
 - Type: `array`
 - Default: `[]`
 
-Round list, a list of objects. A tourney usually has one or more mappools. Each object stands for one round of mappool and is wrapped by `{}`. A typical structure of mappool object is as follows:
+Round list, an array of objects. A tournament usually has one or more mappools. Each object in array stands for one round of mappool and is wrapped by `{}`. A typical structure of the object is as follows:
 
 ```js
 {
@@ -40,18 +40,19 @@ Round list, a list of objects. A tourney usually has one or more mappools. Each 
 }
 ```
 
-- `title`
+- title
 
-	- Type: `string`
-	- Default: `''`
+  - Type: `string`
+  - Default: `''`
 
-	Round name. Appears above each round of mappool as title.
-- `map`
+	Round name that appears above each round of mappool as title.
 
-	- Type: `array`
-	- Default: `[]`
-	
-	Mappool list, a list of objects. Each object stands for a beatmap wrapped by `{}`. Each list should contain at least one beatmap. The structure of beatmap object is as follows:
+- map
+
+  - Type: `array`
+  - Default: `[]`
+
+	Mappool list, an array of objects. Each object stands for a beatmap wrapped by `{}`. Each list should contain at least one beatmap. The structure of beatmap object is as follows:
 
 	```js
 	{
@@ -61,41 +62,41 @@ Round list, a list of objects. A tourney usually has one or more mappools. Each 
 	}
 	```
 
-	- `mod`
+  - mod
 
-		- Type: `string`
-		- Default: `''`
+    - Type: `string`
+    - Default: `''`
 
-		Mod, with which the beatmap should be played. Currently `NM`, `HD`, `HR`, `DT`, `FM`, `TB` and `EX` are supported.
+		Mod, which the beatmap should be played with. Currently `NM`, `HD`, `HR`, `DT`, `FM`, `TB` and `EX` are supported.
 
 		The order of mods doesn't matter, which means you can arrange your mappool starting from arbitrary mods instead of always `NM`.
-	
-	- `index`
+  
+  - index
 
-		- Type: `string`
-		- Default: `''`
+    - Type: `string`
+    - Default: `''`
 		
-		Position of beatmap. It should be a string of a number larger or equal to `1` and wrapped by `''`. The website will render mappool in the order of map list and **top-down**.
+		Position of beatmap. It should be a string of a number larger or equal to `1` and wrapped by `''`. The website will render mappool in the order of map list in **top-down**.
 
-		If there's only one beatmap corresponding to the mod, `index` could be set to default and beatmap position won't be rendered.
+		If there's only one beatmap corresponding to the mod, `index` could be set as default and beatmap position won't be rendered.
 
-		> e.g. If there's only one beatmap in `TB` mod, setting `index` from `1` to `''` will render the beatmap mod as `TB` instead of `TB1`.
-	
-	- `id`
+		> Example: If there's only one beatmap in `TB` mod, set `index` from `1` to `''` then it will render the beatmap mod tag as `TB` instead of `TB1`.
 
-		- Type: `number`
-		- Default: `0`
+  - id
+
+    - Type: `number`
+    - Default: `0`
 
 		Beatmap ID.
 
 - isDefault
 
-	- Type: `boolean`
-	- Default: `false`
+  - Type: `boolean`
+  - Default: `false`
 
-	Whether this mappool is displayed at homepage by default. When set to `true`, this mappool will be displayed at homepage and highlighted.
+	Whether this mappool is displayed at homepage by default. When set as `true`, this mappool will be displayed at homepage first and highlighted.
 
-	If option `isDefault` of all mappools were set to `false`, i.e. not setting default displayed mappool, the website will set the displayed mappool to the first round of mappool of the tournament depending on `homeMappool`.
+	If `isDefault` of all mappools were set to `false`, i.e. not setting default displayed mappool, the website will set the displayed mappool with the first mappool of the tournament which depends on the value of `homeMappool`.
 
 ### homeMappool
 
@@ -104,9 +105,9 @@ Round list, a list of objects. A tourney usually has one or more mappools. Each 
 
 Tournament displayed at homepage by default. All rounds of mappools can be checked conveniently at homepage.
 
-Please ensure its value in line with the name of existing tournaments. If there's a mismatch or its value was set to default, no mappools will be displayed at homepage.
+Please ensure its value in line with the name of existing tournaments. If there's a mismatch or its value was set to default, no mappool will be displayed at homepage.
 
-## Default Configuration
+## Default Configurations
 
 ```js
 window.mappool = {
@@ -137,12 +138,12 @@ window.mappool = {
             { mod: 'FM', index: 3, id: 3871651 },
             { mod: 'EX', index: '', id: 4285919 },
           ],
-          isDefault: false,
+          isDefault: false,// whether displayed at homepage first
         },
         {
           // Name of Round
           title: 'Round 2',
-		  // Beatmap list: Mod, Index, Beatmap ID
+		      // Beatmap list: Mod, Index, Beatmap ID
           map: [
             { mod: 'HD', index: 1, id: 2515480 },
             { mod: 'HD', index: 2, id: 4343206 },
@@ -159,7 +160,7 @@ window.mappool = {
             { mod: 'FM', index: 3, id: 2169428 },
             { mod: 'TB', index: '', id: 2140353 },
           ],
-          isDefault: true,
+          isDefault: true,// whether displayed at homepage first
         },
       ],
     },

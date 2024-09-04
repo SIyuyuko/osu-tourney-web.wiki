@@ -138,7 +138,7 @@ window.mappool = {
             { mod: 'FM', index: 3, id: 3871651 },
             { mod: 'EX', index: '', id: 4285919 },
           ],
-          isDefault: false,
+          isDefault: false,// 是否在主页默认显示
         },
         {
           // 图池名称
@@ -160,7 +160,7 @@ window.mappool = {
             { mod: 'FM', index: 3, id: 2169428 },
             { mod: 'TB', index: '', id: 2140353 },
           ],
-          isDefault: true,
+          isDefault: true,// 是否在主页默认显示
         },
       ],
     },
