@@ -13,8 +13,8 @@ Tournament list, an array of objects. Each object in array stands for one tourna
 
 ```js
 {
-	title: "",
-	children: []
+  title: "",
+  children: []
 }
 ```
 
@@ -45,20 +45,20 @@ Round list, an array of objects. A tournament usually has one or more mappools. 
   - Type: `string`
   - Default: `''`
 
-	Round name that appears above each round of mappool as title.
+  Round name that appears above each round of mappool as title.
 
 - map
 
   - Type: `array`
   - Default: `[]`
 
-	Mappool list, an array of objects. Each object stands for a beatmap wrapped by `{}`. Each list should contain at least one beatmap. The structure of beatmap object is as follows:
+  Mappool list, an array of objects. Each object stands for a beatmap wrapped by `{}`. Each list should contain at least one beatmap. The structure of beatmap object is as follows:
 
 	```js
 	{
-		mod: "",
-		index: "",
-		id: 0,
+          mod: "",
+          index: "",
+          id: 0,
 	}
 	```
 
@@ -67,36 +67,36 @@ Round list, an array of objects. A tournament usually has one or more mappools. 
     - Type: `string`
     - Default: `''`
 
-		Mod, which the beatmap should be played with. Currently `NM`, `HD`, `HR`, `DT`, `FM`, `TB` and `EX` are supported.
+    Mod, which the beatmap should be played with. Currently `NM`, `HD`, `HR`, `DT`, `FM`, `TB` and `EX` are supported.
 
-		The order of mods doesn't matter, which means you can arrange your mappool starting from arbitrary mods instead of always `NM`.
+    The order of mods doesn't matter, which means you can arrange your mappool starting from arbitrary mods instead of always `NM`.
   
   - index
 
     - Type: `string`
     - Default: `''`
-		
-		Position of beatmap. It should be a string of a number larger or equal to `1` and wrapped by `''`. The website will render mappool in the order of map list in **top-down**.
 
-		If there's only one beatmap corresponding to the mod, `index` could be set as default and beatmap position won't be rendered.
+    Position of beatmap. It should be a string of a number larger or equal to `1` and wrapped by `''`. The website will render mappool in the order of map list in **top-down**.
 
-		> Example: If there's only one beatmap in `TB` mod, set `index` from `1` to `''` then it will render the beatmap mod tag as `TB` instead of `TB1`.
+    If there's only one beatmap corresponding to the mod, `index` could be set as default and beatmap position won't be rendered.
+
+    > Example: If there's only one beatmap in `TB` mod, set `index` from `1` to `''` then it will render the beatmap mod tag as `TB` instead of `TB1`.
 
   - id
 
     - Type: `number`
     - Default: `0`
 
-		Beatmap ID.
+    Beatmap ID.
 
 - isDefault
 
   - Type: `boolean`
   - Default: `false`
 
-	Whether this mappool is displayed at homepage by default. When set as `true`, this mappool will be displayed at homepage first and highlighted.
+  Whether this mappool is displayed at homepage by default. When set as `true`, this mappool will be displayed at homepage first and highlighted.
 
-	If `isDefault` of all mappools were set to `false`, i.e. not setting default displayed mappool, the website will set the displayed mappool with the first mappool of the tournament which depends on the value of `homeMappool`.
+  If `isDefault` of all mappools were set to `false`, i.e. not setting default displayed mappool, the website will set the displayed mappool with the first mappool of the tournament which depends on the value of `homeMappool`.
 
 ### homeMappool
 
@@ -144,7 +144,7 @@ window.mappool = {
         {
           // Name of Round
           title: 'Round 2',
-		      // Beatmap list: Mod, Index, Beatmap ID
+          // Beatmap list: Mod, Index, Beatmap ID
           map: [
             { mod: 'HD', index: 1, id: 2515480 },
             { mod: 'HD', index: 2, id: 4343206 },
