@@ -46,7 +46,7 @@
 // 配置模版：https://github.com/SIyuyuko/osu-tourney-web/wiki/command.js#默认配置
 window.command = {
   list: [
-	// 默认指令
+    // 默认指令
     { name: '创建房间', type: 'create', cmd: '!mp make' },
     { name: '设置房间密码', type: 'password', cmd: '!mp password' },
     { name: '邀请玩家', type: 'invite', cmd: '!mp invite' },
@@ -60,7 +60,7 @@ window.command = {
     { name: '中止倒计时', type: 'timerabort', cmd: '!mp aborttimer' },
     { name: 'Pick提示语', type: 'pick', cmd: 'Next team to pick:' },
     { name: 'Ban提示语', type: 'ban', cmd: 'Next team to ban:' },
-	// 自定义指令添加在下方……
+    // 自定义指令添加在下方……
   ]
 };
 ```
