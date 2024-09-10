@@ -46,7 +46,7 @@ Command text.
 // config template see here: https://github.com/SIyuyuko/osu-tourney-web/wiki/command.js-en#default-configurations
 window.command = {
   list: [
-	// default commands
+    // default commands
     { name: 'create room', type: 'create', cmd: '!mp make' },
     { name: 'set password', type: 'password', cmd: '!mp password' },
     { name: 'invite player to the room', type: 'invite', cmd: '!mp invite' },
@@ -60,7 +60,7 @@ window.command = {
     { name: 'abort the timer', type: 'timerabort', cmd: '!mp aborttimer' },
     { name: 'tip words for pick', type: 'pick', cmd: 'Next team to pick:' },
     { name: 'tip words for ban', type: 'ban', cmd: 'Next team to ban:' },
-	// custom commands add here...
+    // custom commands add here...
   ]
 };
 ```
