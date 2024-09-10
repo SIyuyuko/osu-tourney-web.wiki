@@ -97,14 +97,14 @@ Daily words that are showing before dawn. (1:00 AM to 5:00 AM)
 
 ### language
 
-- Type: 'zh' | 'en'`
+- Type: `'zh' | 'en'`
 - Default: `'zh'`
 
 The project display language supports Simplified Chinese and English, and the default display language is Simplified Chinese.
 
 ### theme
 
-- Type: 'light' |'dark '`
+- Type: `'light' |'dark '`
 - Default: `'light'`
 
 The project theme supports both daytime and nighttime modes, and the default theme is daytime mode.

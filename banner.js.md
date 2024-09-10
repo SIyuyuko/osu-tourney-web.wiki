@@ -61,7 +61,7 @@
 - 类型：`boolean`
 - 默认值：`false`
 
-是否将 osu! 主页封面加入壁纸列表。用户在配置了自己的 uid 后，可以通过设置该选项决定是否加载osu! 主页封面。
+是否将 osu! 主页封面加入壁纸列表。用户在配置了自己的 [`uid`](https://github.com/SIyuyuko/osu-tourney-web/wiki/user.js#uid) 后，可以通过设置该选项决定是否加载osu! 主页封面。
 
 ### autoPlayCover
 
@@ -73,6 +73,7 @@
 ## 默认配置
 
 ```js
+// 配置模版：https://github.com/SIyuyuko/osu-tourney-web/wiki/banner.js#默认配置
 window.banner = {
   // 横幅类型 
   bannerType: 'event',

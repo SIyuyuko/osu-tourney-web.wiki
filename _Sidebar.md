@@ -17,13 +17,13 @@ _Keep in mind that this wiki is not yet finished._
 
 ## English
 
-### Intro
+### [Intro](https://github.com/SIyuyuko/osu-tourney-web/wiki/Intro-en)
 
 ### Config
 
 * [user.js](https://github.com/SIyuyuko/osu-tourney-web/wiki/user.js-en)
-* banner.js
-* tournament.js
+* [banner.js](https://github.com/SIyuyuko/osu-tourney-web/wiki/banner.js-en)
+* [tournament.js](https://github.com/SIyuyuko/osu-tourney-web/wiki/tournament.js-en)
 * [mappool.js](https://github.com/SIyuyuko/osu-tourney-web/wiki/mappool.js-en)
-* command.js
+* [command.js](https://github.com/SIyuyuko/osu-tourney-web/wiki/command.js-en)
 * image

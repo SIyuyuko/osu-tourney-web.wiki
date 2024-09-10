@@ -84,7 +84,7 @@
 - 类型：`string`
 - 默认值：`''`
 
-比赛状态，描述当前比赛是否进行或结束。内置选项为：`进行中`、`已结束`。
+比赛状态，描述当前比赛是否进行或结束。内置选项为：`active`、`concluded`。
 
 #### players
 
@@ -135,6 +135,7 @@
 ## 默认配置
 
 ```js
+// 配置模版：https://github.com/SIyuyuko/osu-tourney-web/wiki/tournament.js#默认配置
 window.tournament = {
 	// 比赛列表
 	list: [{
@@ -153,7 +154,7 @@ window.tournament = {
 		// 主表格/网站链接
 		mainSheetUrl: 'https://docs.qq.com/sheet/DUlFBamNmeWFMVFZV',
 		// 比赛状态
-		status: '进行中',
+		status: 'active',
 		// 玩家数量
 		players: 16,
 		// 队伍
@@ -191,7 +192,7 @@ window.tournament = {
 		// 主表格/网站链接
 		mainSheetUrl: '',
 		// 比赛状态
-		status: '已结束',
+		status: 'concluded',
 		// 玩家数量
 		players: 58,
 	}],
